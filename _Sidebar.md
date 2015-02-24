@@ -1,6 +1,6 @@
-[Home](https://github.com/joomla6teen/JoomD/wiki)
-[Features](https://github.com/joomla6teen/JoomD/wiki/Features)
-[Screenshots](https://github.com/joomla6teen/JoomD/wiki/Screenshots)
+* [Home](https://github.com/joomla6teen/JoomD/wiki)
+* [Features](https://github.com/joomla6teen/JoomD/wiki/Features)
+* [Screenshots](https://github.com/joomla6teen/JoomD/wiki/Screenshots)
 
 JoomD in Action: http://demo.joomla6teen.com/joomd/
 
