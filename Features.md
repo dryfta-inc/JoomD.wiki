@@ -1,10 +1,5 @@
 
-*** This is Alpha Version - So please be lenient while writing reviews. ***<br>
-*** Bugs, if any encountered, should be reported to the developers. ***<br>
-*** Please note that we shall provide support on a voluntary basis while JoomD is in Alpha stage. ***<br>
-*** Dedicated support shall be available once JoomD reaches Beta stage. ***<br>
-
-# JoomD Component - Features:
+# JoomD - Features:
 
 > Type Manager
 
