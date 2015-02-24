@@ -1,6 +1,3 @@
-
-# JoomD - Features:
-
 > Type Manager
 
 Create various types of contents in a single Joomla installation viz. Blogs, Hospital listings, Cars listings, Schools listings, Recipes listings, Journals listings with Images and Downloadable files, Article Listings, and anything else you could think of, with each content type having its own set of items, fields and categories.
