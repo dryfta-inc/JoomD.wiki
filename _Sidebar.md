@@ -1,7 +1,7 @@
-*** **[Home](https://github.com/joomla6teen/JoomD/wiki)**
-*** **[Features](https://github.com/joomla6teen/JoomD/wiki/Features)**
-*** **[Screenshots](https://github.com/joomla6teen/JoomD/wiki/Screenshots)**
-*** **[Contribute to the Codebase](https://github.com/joomla6teen/JoomD)**
+*** [Home](https://github.com/joomla6teen/JoomD/wiki)**
+*** [Features](https://github.com/joomla6teen/JoomD/wiki/Features)**
+*** [Screenshots](https://github.com/joomla6teen/JoomD/wiki/Screenshots)**
+*** [Contribute to the Codebase](https://github.com/joomla6teen/JoomD)**
 
 ***
 
