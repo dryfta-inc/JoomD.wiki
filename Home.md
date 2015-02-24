@@ -12,4 +12,6 @@ JoomD is a Content Builder, Directory solution and Content Construction Kit for 
 
 > I love this extension! I used to work with Wordpress a lot and then switched to Joomla, so the format was a little new for me. I was surprised at how easy it was to setup and use JoomD. The configuration page is so simple to use. The color-coded on off buttons are quick to read and easy confirm your settings. I'm using JoomD to create a customized directory. I chose this extension because I really like the simplicity of the pages and clean view. So far it's been great. I haven't had any performance issues. I would like to see a few more options, like templates for example, but the one it came with is a good choice. I would certainly recommend this extension to anyone creating a blog or directory of any kind.
 
+***
+
 ![Content Listings](http://demo.joomla6teen.com/joomd/images/banners/events-listings.png)
