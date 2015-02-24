@@ -1,19 +1,19 @@
-> **Publimatic Backend Original Content Construction**
+> **Original Content Construction Dashboard**
 
 ![](http://demo.joomla6teen.com/joomd/images/banners/Backend-Original-Content-Construction.png)
 
-> **Publimatic Backend Curated Content Construction**
+> **Curated Content Construction Dashboard**
 
 ![](http://demo.joomla6teen.com/joomd/images/banners/Backend-Original-Content-Construction.png)
 
-> **Publimatic Backend Content Listing**
+> **Content Listing Dashboard**
 
 ![](http://demo.joomla6teen.com/joomd/images/banners/Backend-Content-Listing.png)
 
-> **Publimatic Backend Distribution**
+> **Content Distribution Dashboard**
 
 ![](http://demo.joomla6teen.com/joomd/images/banners/Backend-Distribution.png)
 
-> **Publimatic Backend Analytics**
+> **Content Analytics Dashboard**
 
 ![](http://demo.joomla6teen.com/joomd/images/banners/Backend-Analytics.png)
