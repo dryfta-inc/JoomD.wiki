@@ -1,11 +1,15 @@
 > Administration Dashboard
 
-![](http://firsthurt.com/misc/Admin.png)
+![Dashboard](http://firsthurt.com/misc/Admin.png)
 
-> A List Layout
+> Contents in a List Layout
 
-![](http://firsthurt.com/misc/Listing%20Layout.png)
+![Content Listings](http://firsthurt.com/misc/Listing%20Layout.png)
 
 > A Detail Layout
 
-![](http://firsthurt.com/misc/Listing-Detail.png)
+![Content Detail](http://firsthurt.com/misc/Listing-Detail.png)
+
+> Another Listings Layout
+
+![Content Listings](http://demo.joomla6teen.com/joomd/images/banners/events-listings.png)
