@@ -1,4 +1,4 @@
-See a Live Demo: http://demo.joomla6teen.com/joomd/
+JoomD in Action: http://demo.joomla6teen.com/joomd/
 
 Downloads: http://www.joomla6teen.com/JoomD-for-Joomla.html
 
