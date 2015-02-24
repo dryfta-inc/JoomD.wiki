@@ -14,3 +14,5 @@ Basic Documentations: http://www.joomla6teen.com/JoomD-Documentation.html
 Translation Projects: https://www.transifex.com/projects/p/joomd/
 
 Community Support: http://www.joomla6teen.com/Discussions/latest/joomd.html
+
+Knowledge Base: http://www.joomla6teen.com/JoomD-knowledge-base.html
