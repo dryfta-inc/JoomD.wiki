@@ -4,7 +4,7 @@
 
 > **Curated Content Construction Dashboard**
 
-![](http://demo.joomla6teen.com/joomd/images/banners/Backend-Original-Content-Construction.png)
+![](http://demo.joomla6teen.com/joomd/images/banners/Backend-Curated-Content-Construction.png)
 
 > **Content Listing Dashboard**
 
