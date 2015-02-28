@@ -2,7 +2,7 @@
 [Features](https://github.com/joomla6teen/JoomD/wiki/Features)<br>
 [Screenshots](https://github.com/joomla6teen/JoomD/wiki/Screenshots)<br>
 [Contribute to the Codebase](https://github.com/joomla6teen/JoomD)<br>
-[Ideas in Wireframes](https://github.com/joomla6teen/JoomD/wiki/Ideas-in-Wireframes)
+[Future Ideas in Wireframes](https://github.com/joomla6teen/JoomD/wiki/Ideas-in-Wireframes)
 
 ***
 
@@ -14,7 +14,7 @@
 
 **Translation Projects:** https://www.transifex.com/projects/p/joomd/
 
-**Commit Directly to Language files:** https://github.com/joomla6teen/JoomD/tree/master/language
+**Commit to Language files:** https://github.com/joomla6teen/JoomD/tree/master/language
 
 **Community Support:** http://www.joomla6teen.com/Discussions/latest/joomd.html
 
